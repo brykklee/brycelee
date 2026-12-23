@@ -1,0 +1,45 @@
+.container{
+    display: grid;
+    grid-template-columns: 3fr 3fr;
+    grid-template-rows: 3fr 1fr;
+}
+
+.vending{
+    grid-row: 1;
+    grid-column: 2;
+    background-color: rgb(136, 136, 136);
+    margin: 2em;
+    width: 500px;
+    height: 700px;
+}
+
+.genre_container{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 4fr;
+    padding: 1em;
+
+}
+
+.top_row{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+    grid-row: 2;
+    gap: 50px;
+}
+
+.bottom_row{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+    gap: 50px;
+    grid-row: 4;
+}
+
+.snacks{
+    background-color: blueviolet;
+    border: 2px solid black;
+}
+
